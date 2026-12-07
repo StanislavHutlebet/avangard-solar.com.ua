@@ -202,7 +202,8 @@ div.wpcf7-acceptance-missing {
 }
 
 input.wpcf7-not-valid {
-  border-bottom: 1px solid red !important;
+  border: 2px solid #e53935 !important;
+  background-color: rgba(229, 57, 53, 0.08) !important;
 }
 
 div.wpcf7-mail-sent-ok {
